@@ -1,0 +1,44 @@
+@import 'mdb-vue-ui-kit/css/mdb.min.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f5f5f5;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+.btn-toolbar {
+  background: #d9e9cf;
+  color: #616161;
+  border: none;
+  border-radius: 10px;
+  padding: 0.45rem 1rem;
+  font-size: 0.875rem;
+  transition: background 0.25s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.btn-toolbar:hover:not(:disabled) {
+  background: #b6ceb4;
+}
+
+.btn-toolbar:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.btn-toolbar.btn-delete:hover:not(:disabled) {
+  background: #ef4444 !important;
+  color: #fff !important;
+}
+
+.btn-toolbar:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.input-readonly {
+  background-color: #f3f4f6 !important;
+}
